@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 
 <head>
     <meta charset="UTF-8">
@@ -1712,8 +1712,8 @@
         const savedTheme = localStorage.getItem('theme');
         if (savedTheme) {
             html.setAttribute('data-theme', savedTheme);
-            updateIcon(savedTheme);
         }
+        updateIcon(html.getAttribute('data-theme'));
 
         themeToggle.onclick = (e) => {
             e.preventDefault();
