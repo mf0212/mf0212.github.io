@@ -1,8 +1,0 @@
-main:
-  - title: "Publications"
-    url: /publications/
-  # Talks page hidden until I have real invited talks to list.
-  # - title: "Talks"
-  #   url: /talks/
-  - title: "CV"
-    url: /cv/
